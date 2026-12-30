@@ -1,100 +1,182 @@
 ---
 title: "Cómo Iniciar un Proyecto de Programación en 4Geeks"
-subtitle: "Descubre las mejores alternativas para comenzar tu proyecto de programación en 4Geeks. Ya sea que estés utilizando plantillas, clonando repositorios o trabajando en la nube, tenemos la guía perfecta para ti."
+subtitle: "Crea tu propia copia de un proyecto, ábrela en tu ordenador o en Codespaces y comprueba que funciona antes de empezar a programar."
 tags: ["4geeks", "codespaces"]
 authors: ["alesanchezr"]
 
 ---
 
-En 4Geeks entendemos que empezar un proyecto es una de las cosas más difíciles de hacer. Hay muchas maneras diferentes de empezar, tantas que es difícil saber cuál es la mejor o la "forma recomendada".
+Todos los proyectos de 4Geeks empiezan igual: consigues **tu propia copia** del código, la abres y compruebas que funciona. Esta lección explica cada paso.
 
-Después de arduo trabajo, llegamos las siguientes alternativas; por favor, lee cuidadosamente y elige la primera que se adecue a tus necesidades:
+> 👉 Las instrucciones de tu proyecto siempre van primero. Si dicen algo distinto, síguelas.
 
-## 1) Qué repositorio de Github estás intentando abrir?
+## Antes de empezar
 
-El paso más crítico es reconocer cuál repositorio quieres abrir; hay dos opciones:
+Solo tienes que hacer esto una vez en tu ordenador:
 
-- Algunos proyectos requieren empezar de cero utilizando una de las plantillas de 4Geeks.
-- Otros proyectos vienen con código ya pre-escrito; necesitarás hacerle fork y clonar el repositorio principal del proyecto antes de abrirlo.
+1. Crea una cuenta en [GitHub](https://github.com/signup).
+2. Instala [Git](https://git-scm.com/downloads). En Windows incluye **Git Bash**, una terminal que puedes usar en lugar de PowerShell. Los comandos de esta lección funcionan en las dos.
+3. Instala un editor de código, como [VS Code](https://code.visualstudio.com/) o [Cursor](https://cursor.com/).
+4. Abre una terminal y dile a Git quién eres. Usa tu nombre y el correo de tu cuenta de GitHub:
 
-Asegúrate de entender la URL del repositorio que necesitas abrir.
-
-## 2) ¿El repositorio es una plantilla? (solo para plantillas)
-
-Una vez que sepas exactamente cuál es el repositorio que necesitas abrir, navega al repositorio, y mantén en cuenta que el proceso será un poco diferente si el repositorio es una plantilla. Si el repositorio no es una plantilla, sigue al paso  `step 3`.
-
-Algunos repositorios están hechos para ser reutilizados cada vez que empiezas un nuevo proyecto. En 4Geeks hemos creado múltiples plantillas para HTML/CSS, React, Python, etc. [Aquí está la lista completa](https://github.com/4GeeksAcademy/Templates-Boilerplates).
-
-Puedes saber si el repositorio es una plantilla porque contiene un botón que dice `Use this template`.
-
-![Usar esta plantilla](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/template.png)
-
-Si el repositorio es una plantilla, vas a empezar creando un nuevo repositorio basado en la plantilla. Haz clic al botón que dice `Use this template` (usar esta plantilla); se mostrará un menú desplegable. Debes que hacer clic en la opción que dice `Create a new repository` (crear un nuevo repositorio):
-
-![crear repositorio](https://user-images.githubusercontent.com/109599459/230989999-aeba16c4-c1c1-460a-b1bb-94631de6ccc4.png)
-
-Serás redirigido a una nueva vista donde vas a crear tu nuevo repositorio. Haz clic en el botón que dice `Select an owner`; se mostrará un menú desplegable.
-
-> ⚠️ Importante: Si eres actualmente parte de coding bootcamp de 4Geeks Academy, asegúrate de seleccionarlo en este menú desplegable, de lo contrario no obtendrás horas gratuitas de Github Codespaces.
-
-Le tienes que dar a tu repositorio un nombre: Nosotros recomendamos anteponer tu nombre de usuario de Github seguido por el nombre del proyecto en el que vas a estar trabajando. Por ejemplo, `githubusername-my-project-name`:
-
-![Nombre del repositorio](https://user-images.githubusercontent.com/109599459/230991453-38566874-f844-4027-9e7d-3662c7548c66.png)
-
-
-Asegúrate de seleccionar la opción `public`, y luego de eso haz clic en el botón `Create repository from template` (crear repositorio de la plantilla)
-
-![Crear repositorio de la plantilla](https://user-images.githubusercontent.com/109599459/230991967-9c08afca-1355-41a5-8a12-0464b98d7bbd.png)
-
-Serás redirigido a la URL del repositorio. La primera cosa que necesitas hacer es destacar el repositorio, de esta marera lo podrás encontrar más fácil. Tienes que darle clic al botón que dice `star` (destacar):
-
-![Destacar](https://user-images.githubusercontent.com/109599459/230993816-8f404028-b109-40d5-a47c-e149ae6c17ae.png)
-
-> 👉 Nota: Puedes ver tus repositorios destacados haciendo clic en el botón de tu perfil (donde está tu foto o tu avatar); se mostrará un menú desplegable, y tienes que darle clic la opción `Your stars`
-
-![Tus destacados](https://user-images.githubusercontent.com/109599459/230994342-567b1526-c1fb-4d05-b108-f6f3ec4d4208.png)
-
-## 3) Abre el repositorio
-
-Hay 3 maneras de las que puedes abrir un repositorio, por favor elige una:
-
-- Usando una computadora en la nube en Codespaces (recomendado).
-- Usando una computadora en la nube en Gitpod.
-- Trabajando en tu computador local.
-
-### Si estás usando Codespaces (toma 10 segundos)
-
-Actualmente, esta es la manera recomendada para abrir el repo.
-
-Vas a darle clic al botón verde que dice `<> Code`, y luego de ese, al botón que dice `Create codespace on main` (Crear codespace en Main):
-
-![Crear codespace en Main](https://user-images.githubusercontent.com/109599459/230995122-1c00d010-b6d4-4810-852e-1e1524797a34.png)
-
-¡Una nueva ventana será abierta con tu Codespace listo para trabajar!¡Empieza a programar!
-
-> 💻 Nota: aquí hay mas detalles sobre [cómo abrir repositorios con codespaces](https://4geeks.com/es/lesson/como-usar-los-codespaces-de-github).
-
-### Si estás usando Gitpod (Para usuarios heredados)
-
-Por favor, descarga la extensión de Github [para Chrome](https://chrome.google.com/webstore/detail/gitpod-always-ready-to-co/dodmmooeoklaejobgleioelladacbeki) o [para Firefox](https://addons.mozilla.org/en-US/firefox/addon/gitpod/).
-
-Una vez que navegues a la página del repositorio, vas a encontrar un botón verde que dice `Gitpod`. Aquí hay una captura de pantalla que enseña [cómo debe mostrarse el botón en el repositorio](https://storage.googleapis.com/breathecode-asset-images/15d7c805161244a5a38d7bbf82fb8d355073ad7ac195088a453fba5777c3ef99.png). Presiona el botón y el proyecto empezará a abrirse inmediatamente.
-
-> 🍊 Nota: aquí hay mas detalles sobre [abrir repositorios con Gitpod](https://4geeks.com/lesson/how-to-use-gitpod).
-
-### Si estás trabajando localmente en tu computadora
-
-No recomendamos trabajar localmente en tu computadora, pero aquí están las instrucciones por si insistes.
-
-Puedes encontrar explicaciones detalladas [en este artículo](https://4geeks.com/es/how-to/como-clonar-un-repositorio-de-github), pero aquí está el resumen:
-
-- Asegúrate de que tienes git instalado.
-- Encuentra tu terminal de computadora o PowerShell (para Windows).
-- Navega a la carpeta en la que quieres descargar los archivos usando el comando `cd`.
-- Corre el siguiente comando que va a descargar el código.
-
-```sh
-$ git clone https://github.com/4GeeksAcademy/html-hello
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
 ```
 
-- Una vez que el proyecto haya terminado de descargarse, puedes abrir el editor VScode en esa carpeta, usualmente escribiendo `$ code .` en tú terminal (nota el punto al final `.`). Si ese comando no funciona, todavía puedes abrir VSCode, haz clic en "open folder" y busca la carpeta de tu proyecto.
+Estos dos comandos no muestran nada cuando funcionan.
+
+Cada proyecto puede necesitar también sus propias herramientas, como [uv](https://docs.astral.sh/uv/getting-started/installation/) para Python o [Node.js](https://nodejs.org) para JavaScript. Sus instrucciones dicen cuáles.
+
+## 1) ¿Cómo empieza tu proyecto?
+
+Lee las instrucciones de tu proyecto y busca tu caso:
+
+| Tu proyecto... | Qué hacer |
+| -------------- | --------- |
+| Empieza desde una plantilla | [Crea un repositorio desde la plantilla](#2-crea-tu-propia-copia) |
+| Tiene código ya escrito, en otro repositorio | [Crea un fork](#2-crea-tu-propia-copia) |
+| Continúa un repositorio que ya tienes | [Abre tu repositorio](#3-abre-tu-repositorio) y después [crea una rama](#4-si-continúas-un-proyecto-crea-una-rama) |
+
+## 2) Crea tu propia copia
+
+No puedes guardar tus cambios en los repositorios de 4Geeks. Por eso necesitas una copia en **tu propio perfil de GitHub**.
+
+> Las imágenes de esta lección están simplificadas. La página de GitHub puede verse un poco distinta, pero los nombres de los botones son los mismos.
+
+### Si es una plantilla
+
+Una plantilla tiene un botón que dice `Use this template`. Puedes ver [la lista de plantillas de 4Geeks](https://github.com/4GeeksAcademy/Templates-Boilerplates).
+
+![Un repositorio plantilla con el botón Use this template](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/template.png)
+
+Haz clic en `Use this template` y después en `Create a new repository`. Si las instrucciones de tu proyecto tienen un enlace directo a la plantilla, llegarás directamente a este formulario:
+
+![Formulario para crear un repositorio, con tu perfil como propietario](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/choose-your-profile-template.png)
+
+1. En **Owner**, elige **tu propio perfil**.
+2. Escribe un nombre para tu repositorio, como `my-project`.
+3. Selecciona **Public**, para que quien revise tu proyecto pueda ver tu código.
+4. Haz clic en `Create repository`.
+
+### Si no es una plantilla
+
+Abre el repositorio del proyecto y haz clic en `Fork`, en la esquina superior derecha:
+
+![Formulario para crear un fork, con tu perfil como propietario](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/choose-your-profile-fork.png)
+
+1. En **Owner**, elige **tu propio perfil**.
+2. Deja el nombre o escribe otro.
+3. Haz clic en `Create fork`.
+
+En los dos casos, mira la dirección de la página cuando termines. Debe tener **tu nombre de usuario**: `https://github.com/your-username/my-project`.
+
+## 3) Abre tu repositorio
+
+Tienes dos opciones:
+
+- **En tu ordenador (recomendado).** Aprendes a usar las mismas herramientas que en un trabajo y no tienes un límite de horas.
+- **En Codespaces.** Es un ordenador en la nube que usas desde el navegador. Te ayuda si no puedes instalar programas en el tuyo.
+
+### En tu ordenador (recomendado)
+
+**Primero, copia la URL de tu repositorio.** Haz clic en `<> Code`, elige la pestaña `Local` y copia la dirección HTTPS:
+
+![Botón Code, pestaña Local y botón para copiar la URL](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/copy-repository-url.png)
+
+**Después, descárgalo.** Abre una terminal, ve con `cd` a la carpeta donde guardas tus proyectos y ejecuta este comando con tu URL:
+
+```bash
+git clone <your-repository-url>
+```
+
+Verás algo parecido a esto. Los números pueden ser distintos:
+
+```text
+Cloning into 'my-project'...
+remote: Enumerating objects: 25, done.
+Receiving objects: 100% (25/25), done.
+```
+
+**Por último, abre la carpeta en tu editor.** Elige _File → Open Folder_ y selecciona la carpeta que Git acaba de crear. A partir de ahora, usa la terminal de tu editor: se abre en la carpeta del proyecto.
+
+> 💡 Hay un atajo desde la terminal: entra en la carpeta con `cd my-project` y escribe `code .` para VS Code o `cursor .` para Cursor. Si no se encuentra el comando, abre la carpeta desde el menú.
+
+> 👉 La primera vez que subas cambios, Git puede pedirte que inicies sesión en GitHub. Acéptalo en la ventana del navegador que se abre.
+
+Si necesitas más detalles, lee [cómo clonar un repositorio de GitHub](https://4geeks.com/es/how-to/como-clonar-un-repositorio-de-github).
+
+### En Codespaces
+
+Haz clic en `<> Code`, elige la pestaña `Codespaces` y haz clic en `Create codespace on main`:
+
+![Botón Code, pestaña Codespaces y botón Create codespace on main](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/create-your-codespace.png)
+
+Se abre una pestaña nueva con un editor y una terminal. La primera vez puede tardar unos minutos.
+
+> ⚠️ Tu cuenta de GitHub incluye un número limitado de horas gratis al mes. Detén tu codespace cuando termines: puedes verlos todos en [github.com/codespaces](https://github.com/codespaces).
+
+Si necesitas más detalles, lee [cómo usar GitHub Codespaces](https://4geeks.com/es/lesson/como-usar-los-codespaces-de-github).
+
+## 4) Si continúas un proyecto, crea una rama
+
+Sáltate este paso si acabas de crear tu copia.
+
+Cuando un proyecto continúa otro, trabajas en una **rama**. Así, `main` conserva la versión que funciona. Las instrucciones de tu proyecto dicen el nombre de la rama:
+
+```bash
+git switch main
+git pull
+git switch -c <branch-name>
+```
+
+La última línea que ves debe parecerse a esta:
+
+```text
+Switched to a new branch 'feature/my-change'
+```
+
+> ⚠️ Si el Pull Request del proyecto anterior sigue abierto, únelo a `main` antes de ejecutar estos comandos. Si no, sus cambios no estarán en tu rama nueva.
+
+## 5) Comprueba que funciona
+
+Antes de escribir código:
+
+1. Instala lo que piden las instrucciones de tu proyecto.
+2. Ejecuta el proyecto con el comando que te dan.
+3. Compara lo que ves con la salida de ejemplo de las instrucciones.
+
+Si es igual, ¡ya puedes empezar a programar! Si no lo es, arréglalo ahora: es mucho más fácil encontrar un problema antes de cambiar nada.
+
+| Lo que ves | Causa probable |
+| ---------- | -------------- |
+| No se encuentra `git` | Git no está instalado, o tienes que cerrar la terminal y abrirla de nuevo |
+| `Repository not found` | La URL tiene un error, o el repositorio es privado y no has iniciado sesión |
+| No puedes subir tus cambios, con el error `403` | Clonaste el repositorio de 4Geeks y no tu copia. Vuelve al paso 2 |
+| El programa no encuentra sus archivos | Tu terminal está en otra carpeta. Abre la carpeta del proyecto en tu editor |
+
+---
+
+## Legacy: si perteneces a la organización 4GeeksAcademy
+
+> ⚠️ **Probablemente no necesitas esta sección.** Hoy, tanto las plantillas como los forks se crean en tu propio perfil. Solo está aquí para los estudiantes que ya trabajan dentro de la organización `4GeeksAcademy` en GitHub.
+
+Antes, los estudiantes creaban sus repositorios dentro de la organización para usar sus horas de Codespaces. Si es tu caso, estas son las diferencias:
+
+**1. El propietario.** Cuando crees el repositorio, elige `4GeeksAcademy` en **Owner**. Empieza el nombre con tu usuario de GitHub, como `githubusername-my-project-name`, porque todos los estudiantes comparten el mismo espacio:
+
+![Elige 4GeeksAcademy como propietario](https://user-images.githubusercontent.com/109599459/230991453-38566874-f844-4027-9e7d-3662c7548c66.png)
+
+**2. La visibilidad.** Selecciona `Public` y haz clic en el botón para crear el repositorio:
+
+![Selecciona Public y crea el repositorio](https://user-images.githubusercontent.com/109599459/230991967-9c08afca-1355-41a5-8a12-0464b98d7bbd.png)
+
+**3. La estrella.** Tu repositorio no está en tu perfil, así que haz clic en `Star` para encontrarlo después:
+
+![Botón Star del repositorio](https://user-images.githubusercontent.com/109599459/230993816-8f404028-b109-40d5-a47c-e149ae6c17ae.png)
+
+Para ver tus repositorios con estrella, haz clic en tu foto de perfil y elige la opción de tus estrellas:
+
+![Opción Your stars en el menú del perfil](https://user-images.githubusercontent.com/109599459/230994342-567b1526-c1fb-4d05-b108-f6f3ec4d4208.png)
+
+El resto de los pasos son iguales: vuelve a [abrir tu repositorio](#3-abre-tu-repositorio).
