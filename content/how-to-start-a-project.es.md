@@ -26,6 +26,8 @@ git config --global user.email "you@example.com"
 
 Estos dos comandos no muestran nada cuando funcionan.
 
+5. [Conecta tu ordenador con GitHub](https://4geeks.com/es/lesson/conecta-tu-ordenador-con-github) con una llave SSH o con GitHub CLI. Sin esto puedes descargar proyectos, pero no puedes subir tus cambios: GitHub no acepta tu contraseña en la terminal.
+
 Cada proyecto puede necesitar también sus propias herramientas, como [uv](https://docs.astral.sh/uv/getting-started/installation/) para Python o [Node.js](https://nodejs.org) para JavaScript. Sus instrucciones dicen cuáles.
 
 ## 1) ¿Cómo empieza tu proyecto?
@@ -80,9 +82,9 @@ Tienes dos opciones:
 
 ### En tu ordenador (recomendado)
 
-**Primero, copia la URL de tu repositorio.** Haz clic en `<> Code`, elige la pestaña `Local` y copia la dirección HTTPS:
+**Primero, copia la URL de tu repositorio.** Haz clic en `<> Code`, elige la pestaña `Local` y copia la dirección. Elige `SSH` si conectaste tu ordenador con una llave SSH, o `HTTPS` si usaste GitHub CLI:
 
-![Botón Code, pestaña Local y botón para copiar la URL](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/copy-repository-url.png)
+![Botón Code, pestaña Local, opción SSH y botón para copiar la URL](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/copy-repository-url.png)
 
 **Después, descárgalo.** Abre una terminal, ve con `cd` a la carpeta donde guardas tus proyectos y ejecuta este comando con tu URL:
 
@@ -102,7 +104,7 @@ Receiving objects: 100% (25/25), done.
 
 > 💡 Hay un atajo desde la terminal: entra en la carpeta con `cd my-project` y escribe `code .` para VS Code o `cursor .` para Cursor. Si no se encuentra el comando, abre la carpeta desde el menú.
 
-> 👉 La primera vez que subas cambios, Git puede pedirte que inicies sesión en GitHub. Acéptalo en la ventana del navegador que se abre.
+> 👉 ¿Git te pide usuario y contraseña, o ves `Permission denied (publickey)`? Todavía tienes que [conectar tu ordenador con GitHub](https://4geeks.com/es/lesson/conecta-tu-ordenador-con-github).
 
 Si necesitas más detalles, lee [cómo clonar un repositorio de GitHub](https://4geeks.com/es/how-to/como-clonar-un-repositorio-de-github).
 
@@ -152,6 +154,7 @@ Si es igual, ¡ya puedes empezar a programar! Si no lo es, arréglalo ahora: es 
 | ---------- | -------------- |
 | No se encuentra `git` | Git no está instalado, o tienes que cerrar la terminal y abrirla de nuevo |
 | `Repository not found` | La URL tiene un error, o el repositorio es privado y no has iniciado sesión |
+| Git no acepta tu contraseña, o `Permission denied (publickey)` | Tu ordenador no está conectado con tu cuenta. [Conéctalo con GitHub](https://4geeks.com/es/lesson/conecta-tu-ordenador-con-github) |
 | No puedes subir tus cambios, con el error `403` | Clonaste el repositorio de 4Geeks y no tu copia. Vuelve al paso 2 |
 | El programa no encuentra sus archivos | Tu terminal está en otra carpeta. Abre la carpeta del proyecto en tu editor |
 

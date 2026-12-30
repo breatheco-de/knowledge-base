@@ -26,6 +26,8 @@ git config --global user.email "you@example.com"
 
 These two commands don't show anything when they work.
 
+5. [Connect your computer to GitHub](https://4geeks.com/lesson/connect-your-computer-to-github) with an SSH key or with GitHub CLI. Without this, you can download projects, but you can't push your changes: GitHub doesn't accept your password in the terminal.
+
 Each project can also need its own tools, such as [uv](https://docs.astral.sh/uv/getting-started/installation/) for Python or [Node.js](https://nodejs.org) for JavaScript. Its instructions say which ones.
 
 ## 1) How does your project start?
@@ -80,9 +82,9 @@ You have two options:
 
 ### On your computer (recommended)
 
-**First, copy the URL of your repository.** Click `<> Code`, choose the `Local` tab, and copy the HTTPS address:
+**First, copy the URL of your repository.** Click `<> Code`, choose the `Local` tab, and copy the address. Choose `SSH` if you connected your computer with an SSH key, or `HTTPS` if you used GitHub CLI:
 
-![Button Code, tab Local and button to copy the URL](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/copy-repository-url.png)
+![Button Code, tab Local, option SSH and button to copy the URL](https://raw.githubusercontent.com/breatheco-de/knowledge-base/main/images/copy-repository-url.png)
 
 **Then, download it.** Open a terminal, go with `cd` to the folder where you keep your projects, and run this command with your URL:
 
@@ -102,7 +104,7 @@ Receiving objects: 100% (25/25), done.
 
 > 💡 There is a shortcut from the terminal: enter the folder with `cd my-project`, and write `code .` for VS Code or `cursor .` for Cursor. If the command isn't found, open the folder from the menu.
 
-> 👉 The first time that you push changes, Git may ask you to sign in to GitHub. Accept it in the browser window that opens.
+> 👉 Does Git ask for your username and password, or do you see `Permission denied (publickey)`? You still have to [connect your computer to GitHub](https://4geeks.com/lesson/connect-your-computer-to-github).
 
 If you need more details, read [how to clone a repository from GitHub](https://4geeks.com/how-to/github-clone-repository).
 
@@ -152,6 +154,7 @@ If it's the same, you're ready to start coding! If it isn't, fix it now: it's mu
 | ------------ | ------------ |
 | `git` isn't found | Git isn't installed, or you have to close the terminal and open it again |
 | `Repository not found` | The URL has a mistake, or the repository is private and you haven't signed in |
+| Git doesn't accept your password, or `Permission denied (publickey)` | Your computer isn't connected to your account. [Connect it to GitHub](https://4geeks.com/lesson/connect-your-computer-to-github) |
 | You can't push your changes, with the error `403` | You cloned the 4Geeks repository and not your copy. Go back to step 2 |
 | The program doesn't find its files | Your terminal is in another folder. Open the folder of the project in your editor |
 
